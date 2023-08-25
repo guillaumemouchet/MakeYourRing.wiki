@@ -10,28 +10,28 @@
 
 ## Analyse
 
-- [Cahier des Charges](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3285-tb-il/276/MakeYourRing/-/wikis/Cahier-des-charges)
-- [Recherche et Documentation](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3285-tb-il/276/MakeYourRing/-/wikis/Recherche-et-documentation)
+- [Cahier des Charges]()
+- [Recherche et Documentation]()
 
 ## Planification
 
-- [Gantt](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3285-tb-il/276/MakeYourRing/-/wikis/Gantt)
+- [Gantt]()
 - [Tâches / Board sur GitLab](https://gitlab-etu.ing.he-arc.ch/groups/isc/2022-23/niveau-3/3285-tb-il/276/-/boards)
-- [Journal de travail](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3285-tb-il/276/MakeYourRing/-/wikis/Journal-de-bord)
+- [Journal de travail]()
 
 ## Conception
 
-- [Maquette](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3285-tb-il/276/MakeYourRing/-/wikis/Maquette)
+- [Maquette]()
 
 ## Réalisation
 
 - Exécutable can be found on the disk at P:\\Formation\\200_Bachelor\\260_TravailBachelor\\264_ISC\\23ISC-TB276_holo-makeyourring\\010-Etudiants
-- [Code source](https://gitlab-etu.ing.he-arc.ch/isc/2022-23/niveau-3/3285-tb-il/276/MakeYourRing)
+- [Code source]()
 
 ## Présentation
 
-- [MakeYourRing_pres.pptx](blob:https://gitlab-etu.ing.he-arc.ch/4e9401e2-6135-4b3b-a3a6-cf1eb100747d)
-- [MakeYourRing_Rapport.pdf](uploads/09930f88934197eb8658d74626c2af72/MakeYourRing_Rapport.pdf)
+- [MakeYourRing_pres.pptx](https://github.com/guillaumemouchet/MakeYourRing/files/12439115/MakeYourRing_pres.pptx)
+- [MakeYourRing_Rapport.pdf](https://github.com/guillaumemouchet/MakeYourRing/files/12439110/MakeYourRing_Rapport.pdf)
 - [Vidéo de démo](https://www.youtube.com/watch?v=mCVi3AvphBY&ab_channel=Frostybite01)
 
-![logoTransHeArc](uploads/65f26cbcdb9bf80b925a34462a256965/logoTransHeArc.png)_Copyright HE-ARC, all rights reserved_
+![logoTransHeArc](https://github.com/guillaumemouchet/MakeYourRing/assets/81307351/f681c9de-4723-4793-a96a-2c65ad26394a)_Copyright HE-ARC, all rights reserved_
