@@ -10,18 +10,18 @@
 
 ## Analyse
 
-- [Cahier des Charges]()
-- [Recherche et Documentation]()
+- [Cahier des Charges](https://github.com/guillaumemouchet/MakeYourRing/wiki/Cahier-des-charges)
+- [Recherche et Documentation](https://github.com/guillaumemouchet/MakeYourRing/wiki/Recherche-et-documentation)
 
 ## Planification
 
-- [Gantt]()
+- [Gantt](https://github.com/guillaumemouchet/MakeYourRing/wiki/Gantt)
 - [Tâches / Board sur GitLab](https://gitlab-etu.ing.he-arc.ch/groups/isc/2022-23/niveau-3/3285-tb-il/276/-/boards)
-- [Journal de travail]()
+- [Journal de travail](https://github.com/guillaumemouchet/MakeYourRing/wiki/Journal-de-travail)
 
 ## Conception
 
-- [Maquette]()
+- [Maquette](https://github.com/guillaumemouchet/MakeYourRing/wiki/Maquette)
 
 ## Réalisation
 
