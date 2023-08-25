@@ -1,5 +1,7 @@
 ### Marche à suivre sur comment créer un projet UWP.
 
+[Créer un projet Universal Windows Plateform.pdf](https://github.com/guillaumemouchet/MakeYourRing/files/12439185/Creer.un.projet.Universal.Windows.Plateform.pdf)
+
 <span dir="">Cette marche à suivre est partiellement inspirée du tuto de </span>[<span dir="">Suraj Pattar</span>](https://www.youtube.com/watch?v=dOsYerpKloY)<span dir="">.</span>
 
 1. <span dir="">Créer un projet Unity 3D avec 2020.3.45f LTS, en y ajoutant les dépendances UWP et ILL2CP</span>
