@@ -1,4 +1,5 @@
 ### Marche à suivre sur comment créer un projet PC Remoting.
+[Créer un projet PC Remoting.pdf](https://github.com/guillaumemouchet/MakeYourRing/files/12439189/Creer.un.projet.PC.Remoting.pdf)
 
 Le tuto de [Suraj Pattar](https://www.youtube.com/watch?v=dOsYerpKloY) aide à la mise en place de certains points.
 
