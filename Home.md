@@ -11,8 +11,7 @@
 ## Analyse
 
 - [Cahier des Charges](https://github.com/guillaumemouchet/MakeYourRing/wiki/Cahier-des-charges)
-- [Recherche et Documentation](https://github.com/guillaumemouchet/MakeYourRing/wiki/Recherche-et-documentation)
-
+- [Recherches et documentations](https://github.com/guillaumemouchet/MakeYourRing/wiki/Recherches-et-documentations)
 ## Planification
 
 - [Gantt](https://github.com/guillaumemouchet/MakeYourRing/wiki/Gantt)
